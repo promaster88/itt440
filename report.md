@@ -43,10 +43,10 @@ The diagram below illustrates how the test traffic flows from my local VM to the
 
 ```mermaid
 graph LR
-    A[User (VirtualBox/Ubuntu)] -- k6 Script --> B(Router / Unifi Network)
-    B -- HTTP Requests --> C{Sooka.my Server}
-    C -- 200 OK / Latency Data --> B
-    B -- JSON Metrics --> A
+    A["User (VirtualBox/Ubuntu)"] -- k6 Script --> B("Router / Unifi Network")
+    B -- HTTP Requests --> C{"Sooka.my Server"}
+    C -- "200 OK / Latency Data" --> B
+    B -- "JSON Metrics" --> A
     style A fill:#f9f,stroke:#333,stroke-width:2px
     style C fill:#bbf,stroke:#333,stroke-width:2px
 ```
